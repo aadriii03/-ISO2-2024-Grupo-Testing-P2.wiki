@@ -162,32 +162,9 @@ Una solución para este problema consiste en transformar el método en uno de la
 
 Sin embargo en el enunciado se nos deja claro que no deberían existir ambigüedades a la hora de asignar una cuenta a un cliente:
 
-"Se supone que no puede haber ambigüedades en el tipo de cuenta que se le puede ofrecer a un 
+**Texto extraído directamente del enunciado**: *Se supone que no puede haber ambigüedades en el tipo de cuenta que se le puede ofrecer a un 
 determinado cliente. Si las encontrara, escriba las suposiciones y excepciones que considere más 
-adecuadas."
+adecuadas.*
 
 ### Código solucionado
-```java
-public static void determinarProducto(Cliente cliente) {
-        int edad = cliente.getEdad();
-        boolean estudiando = cliente.getEstudiando();
-        boolean viveConPadres = cliente.getVive_con_padres();
-        boolean trabaja = cliente.getTrabaja();
-
-        if (edad < 18 && estudiando && viveConPadres) {
-            System.out.println(comprobarCuentaConfort(cliente));
-        } else if (edad < 25 && estudiando && !viveConPadres) {
-             System.out.println(comprobarCuentaVamosQueTuPuedes(cliente));
-        } else if (edad >= 18 && edad <= 25 && trabaja && viveConPadres) {
-            System.out.println(comprobarCuentaAhorra(cliente));
-        } else if (edad >= 18 && edad <= 25 && trabaja && !viveConPadres) {
-             System.out.println(comprobarCuentaNido(cliente));
-        } else if (edad > 25 && trabaja && viveConPadres) {
-            System.out.println(comprobarCuentaIndependizate(cliente));
-        } else if (edad > 25 && trabaja && !viveConPadres) {
-            System.out.println(comprobarCuentaBienvenidoVidaAdulta(cliente));
-        } else {
-            return "No se encontró un producto adecuado";
-        }
-    }
 ```
