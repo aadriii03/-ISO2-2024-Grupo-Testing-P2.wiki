@@ -173,7 +173,7 @@ un intervalo de edades válidas [18, 24] y la condición de no vivir con sus pad
 
 Como esto es un problema directamente relacionado con la semántica del problema la solución pasa por modificar el enunciado. Es necesario añadir la condición de que para recomendar la cuenta "Vamos que tú puedes" el cliente no este trabajando. Lo mismo para la recomendación de la cuenta "Saltando del Nido", hay que añadir la condición de que no este estudiando. 
 
-### Enunciado modificado: 
+### Enunciado modificado
 
 *2) Si tiene menos de 25 años, está estudiando, está desplazado del domicilio familiar, y no esta trabajando, se 
 le ofrecerá la “Cuenta Vamos que tú puedes”.* 
