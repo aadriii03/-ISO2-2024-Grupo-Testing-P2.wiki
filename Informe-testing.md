@@ -38,6 +38,8 @@ condiciones/decisiones. Es por ello que hemos definido los siguientes valores de
 (Aquí se definen los objetos de prueba con valores que no deberían influir en las decisiones, pero son necesarios para la correcta instanciación de 
 los objetos, por ejemplo la variable trabaja en la primera decisión).
 
+*Cada fila representa un objeto cliente
+
 ## Decisión 1                                                                         
 | Edad   | Estudiando  | Vive con padres | Trabaja | Decisión |
 |--------|-------------|-----------------|---------|----------|
