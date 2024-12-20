@@ -45,7 +45,17 @@ los objetos, por ejemplo la variable trabaja en la primera decisión).
 |     15 |   false     |  true           | true    |
 |     15 |   true      |  true           | true    |
 |     15 |   true      |  true           | true    |
+
 ## Decisión 2
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+28 | false | false | true
+21 | false | true | true
+15 | true | true | true
+21 | true | false | true
+
+## Decisión 3
 
 Edad | Estudiando | Vive con padres | Trabaja
 -- | -- | -- | --
@@ -53,6 +63,39 @@ Edad | Estudiando | Vive con padres | Trabaja
 21 | false | true | false
 21 | true | false | false
 21 | true | true | true
+
+## Decisión 4
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+34 | false | true | false
+21 | false | true | false
+21 | true | true | true
+21 | true | false | true
+
+## Decisión 5
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+15 | false | true | false
+18 | false | false | false
+34 | true | false | true
+28 | true | true | true
+
+## Decisión 6
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+21 | false | false | false
+34 | false | true | false
+28 | true | true | true
+34 | true | false | true
+
+## Cliente inválido 
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+99 | false | false | false
 
 # 3. Estrategia seguida
 
