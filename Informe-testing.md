@@ -101,4 +101,16 @@ Edad | Estudiando | Vive con padres | Trabaja | Decisión
 
 # 3. Estrategia seguida
 
+Hemos definido un test para cada una de las decisiones donde veremos si se obtienen los resultados de las decisiones esperados para cada una de los objetos Cliente. Como el método devuelve cadenas comprobaremos si la cadena es como esperamos mediante un assertEquals (casos donde Decisión = true) o assertNotEquals (casos donde Decisión = false).
+
+## Ejemplo de test para una decisión 
+```java
+	@Test
+	public void testDeterminarProducto1Decision() {
+		assertNotEquals(RecomendarProducto.determinarProducto(c1Decision1), "Cuenta Confort");
+		assertNotEquals(RecomendarProducto.determinarProducto(c2Decision1), "Cuenta Confort");
+		assertNotEquals(RecomendarProducto.determinarProducto(c3Decision1), "Cuenta Confort");
+		assertEquals(RecomendarProducto.determinarProducto(c4Decision1), "Cuenta Confort");
+	}
+```
 # 4. Problemas encontrados y soluciones
