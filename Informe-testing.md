@@ -35,6 +35,9 @@ También comprobaremos el caso en el que no existe ninguna recomendación posibl
 
 Para poder realizar los test hemos de definir una serie de instancias de la clase Cliente con las combinaciones mínimas para cumplir la cobertura de 
 condiciones/decisiones. Es por ello que hemos definido los siguientes valores de prueba.
+(Aquí se definen los objetos de prueba con valores que no deberían influir en las decisiones, pero son necesarios para la correcta instanciación de 
+los objetos, por ejemplo la variable trabaja en la primera decisión).
+
 ## Decisión 1                                                                         
 | Edad   | Estudiando  | Vive con padres | Trabaja |
 |--------|-------------|-----------------|---------|
