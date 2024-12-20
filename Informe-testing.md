@@ -39,63 +39,63 @@ condiciones/decisiones. Es por ello que hemos definido los siguientes valores de
 los objetos, por ejemplo la variable trabaja en la primera decisión).
 
 ## Decisión 1                                                                         
-| Edad   | Estudiando  | Vive con padres | Trabaja |
-|--------|-------------|-----------------|---------|
-|     21 |   false     |  true           | true    |
-|     15 |   false     |  true           | true    |
-|     15 |   true      |  true           | true    |
-|     15 |   true      |  true           | true    |
+| Edad   | Estudiando  | Vive con padres | Trabaja | Decisión |
+|--------|-------------|-----------------|---------|----------|
+|     21 |   false     |  true           | true    | false    |
+|     15 |   false     |  true           | true    | false    |
+|     15 |   true      |  true           | true    | false    |
+|     15 |   true      |  true           | true    | true     |
 
 ## Decisión 2
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-28 | false | false | true
-21 | false | true | true
-15 | true | true | true
-21 | true | false | true
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | --  | --
+28 | false | false | true | false
+21 | false | true | true | false
+15 | true | true | true | false
+21 | true | false | true | true
 
 ## Decisión 3
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-34 | false | true | true
-21 | false | true | false
-21 | true | false | false
-21 | true | true | true
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | -- | --
+34 | false | true | true | false
+21 | false | true | false | false
+21 | true | false | false | false
+21 | true | true | true | true
 
 ## Decisión 4
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-34 | false | true | false
-21 | false | true | false
-21 | true | true | true
-21 | true | false | true
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | -- | --
+34 | false | true | false | false
+21 | false | true | false | false
+21 | true | true | true | false
+21 | true | false | true | true
 
 ## Decisión 5
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-15 | false | true | false
-18 | false | false | false
-34 | true | false | true
-28 | true | true | true
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | -- | --
+15 | false | true | false | false
+18 | false | false | false | false
+34 | true | false | true | false
+28 | true | true | true | true
 
 ## Decisión 6
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-21 | false | false | false
-34 | false | true | false
-28 | true | true | true
-34 | true | false | true
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | -- | --
+21 | false | false | false | false
+34 | false | true | false | false
+28 | true | true | true | false
+34 | true | false | true | true
 
 ## Cliente inválido 
 
-Edad | Estudiando | Vive con padres | Trabaja
--- | -- | -- | --
-99 | false | false | false
+Edad | Estudiando | Vive con padres | Trabaja | Decisión
+-- | -- | -- | -- | --
+99 | false | false | false | true
 
 # 3. Estrategia seguida
 
