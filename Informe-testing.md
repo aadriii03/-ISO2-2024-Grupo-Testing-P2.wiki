@@ -33,6 +33,18 @@ También comprobaremos el caso en el que no existe ninguna recomendación posibl
 ```
 # 2. Definición de los valores de prueba
 
+Para poder realizar los test hemos de definir una serie de instancias de la clase Cliente con las combinaciones mínimas para cumplir la cobertura de 
+condiciones/decisiones. Es por ello que hemos definido los siguientes valores de prueba.
+| Decisión 1                                                                         |
+|------------------------------------------------------------------------------------|
+| Edad              | Estudiando | Vive con padres |
+|---------------------------------|-------------------------|------------------------|
+|      |               |                     |
+|      |               |                   |
+|     |              |                     |
+|              |            |                    |
+
+
 # 3. Estrategia seguida
 
 # 4. Problemas encontrados y soluciones
