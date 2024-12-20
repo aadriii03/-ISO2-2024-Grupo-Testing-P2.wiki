@@ -156,7 +156,7 @@ Edad | Estudiando | Vive con padres | Trabaja
 
 Usamos esta instancia cliente buscando que devuelva "Cuenta Saltando del nido" pero devuelve "Cuenta Vamos que tú puedes" debido a que esta instancia cliente cumple las condiciones necesarias para ser recomendado por las dos.
 
-## Solución 
+## Solución (eliminar la ambigüedad)
 
 Una solución para este problema consiste en transformar el método en uno de la clase Principal, haciendo que en lugar de devolver cadenas las imprima. Esto permite que al cliente se le recomienden varios productos. Esta solución acarrea también el problema de que el método dejaría de ser testeable al no devolver nada. Esto puede ser solucionado modularizando el método y convirtiendo cada una de las decisiones en métodos independientes. De esta manera solo sería necesario testear los métodos correspondientes a las decisiones. 
 
@@ -167,5 +167,20 @@ determinado cliente. Si las encontrara, escriba las suposiciones y excepciones q
 adecuadas.*
 
 Es por ello que la solución tiene que consistir en añadir una restricción a las condiciones afectadas para terminar con esta ambigüedad. 
+
+El problema es fruto de que en la decisión 2 (recomendar Cuenta Vamos que tú puedes), y la decisión 4 (recomendar Cuenta Saltando del Nido) comparten 
+un intervalo de edades válidas [18, 24] y la condición de no vivir con sus padres. La última condición de ambas condiciones son independientes entre si (trabaja y estudia), por lo que en el caso de que ambas sean verdaderas aparecerá la ambigüedad.
+
+Como esto es un problema directamente relacionado con la semántica del problema la solución pasa por modificar el enunciado. Es necesario añadir la condición de que para recomendar la cuenta "Vamos que tú puedes" el cliente no este trabajando. Lo mismo para la recomendación de la cuenta "Saltando del Nido", hay que añadir la condición de que no este estudiando. 
+
+### Enunciado modificado: 
+
+*2) Si tiene menos de 25 años, está estudiando, está desplazado del domicilio familiar, y no esta trabajando, se 
+le ofrecerá la “Cuenta Vamos que tú puedes”.* 
+
+*3) Si es mayor de edad, y si ha empezado a trabajar, pero vive con sus padres, se le ofrecerá 
+la “Cuenta Ahorra ahora que puedes”; por el contrario, si ya no vive con sus padres y no estudia, se 
+le ofrecerá la “Cuenta Saltando del Nido”*
+
 ### Código solucionado
 ```
