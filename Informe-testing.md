@@ -147,3 +147,8 @@ public static String determinarProducto(Cliente cliente) {
         }
     }
 ```
+En caso de que algún if se evalúe como true este devolverá la cadena sin comprobar si cumple el resto. Esto ocurre en el caso de esta instancia Cliente:
+
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+28 | true | true | true
