@@ -46,7 +46,19 @@ los objetos, por ejemplo la variable trabaja en la primera decisión).
 |     15 |   true      |  true           | true    |
 |     15 |   true      |  true           | true    |
 ## Decisión 2
+<html>
+<body>
+<!--StartFragment-->
+Edad | Estudiando | Vive con padres | Trabaja
+-- | -- | -- | --
+34 | false | true | true
+21 | false | true | false
+21 | true | false | false
+21 | true | true | true
 
+<!--EndFragment-->
+</body>
+</html>
 # 3. Estrategia seguida
 
 # 4. Problemas encontrados y soluciones
