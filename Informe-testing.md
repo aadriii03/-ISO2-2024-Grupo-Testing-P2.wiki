@@ -114,3 +114,4 @@ Hemos definido un test para cada una de las decisiones donde veremos si se obtie
 	}
 ```
 # 4. Problemas encontrados y soluciones
+Al realizar los test nos hemos encontrado con el siguiente error: 
