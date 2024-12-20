@@ -116,7 +116,9 @@ Hemos definido un test para cada una de las decisiones donde veremos si se obtie
 # 4. Problemas encontrados y soluciones
 Al realizar los test nos hemos encontrado con el siguiente error: 
 
+```bash
 [ERROR] [1;31mFailures: [m
 [ERROR] [1;31m  TestRecomendarProducto.testDeterminarProducto4Decision:120 expected:<Cuenta [Vamos que tú puedes]> but was:<Cuenta [Saltando del Nido]>[m
 [INFO] 
 [ERROR] [1;31mTests run: 7, Failures: 1, Errors: 0, Skipped: 0
+```
