@@ -162,9 +162,10 @@ Una solución para este problema consiste en transformar el método en uno de la
 
 Sin embargo en el enunciado se nos deja claro que no deberían existir ambigüedades a la hora de asignar una cuenta a un cliente:
 
-**Texto extraído directamente del enunciado**: *Se supone que no puede haber ambigüedades en el tipo de cuenta que se le puede ofrecer a un 
++ **Texto extraído directamente del enunciado**: *Se supone que no puede haber ambigüedades en el tipo de cuenta que se le puede ofrecer a un 
 determinado cliente. Si las encontrara, escriba las suposiciones y excepciones que considere más 
 adecuadas.*
 
+Es por ello que la solución tiene que consistir en añadir una restricción a las condiciones afectadas para terminar con esta ambigüedad. 
 ### Código solucionado
 ```
