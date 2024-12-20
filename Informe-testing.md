@@ -151,4 +151,6 @@ En caso de que algún if se evalúe como true este devolverá la cadena sin comp
 
 Edad | Estudiando | Vive con padres | Trabaja
 -- | -- | -- | --
-28 | true | true | true
+28 | true | false | true
+
+Usamos esta instancia cliente buscando que devuelva "Cuenta Saltando del nido" pero devuelve "Cuenta Vamos que tú puedes" debido a que esta instancia cliente cumple las condiciones necesarias para ser recomendado por las dos.
