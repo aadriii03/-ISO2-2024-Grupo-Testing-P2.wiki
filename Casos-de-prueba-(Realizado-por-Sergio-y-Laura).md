@@ -1,0 +1,1 @@
+Para probar el problema 2 se han usado el siguiente conjunto de valores:
