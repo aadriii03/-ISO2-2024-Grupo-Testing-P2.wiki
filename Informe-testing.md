@@ -4,6 +4,33 @@ Una vez comentados estos aspectos pasaremos a comentar punto a punto lo menciona
 
 # 1. Casos de prueba seleccionados
 
+Probaremos todas las combinaciones posibles para el método determinarProducto, ya que es el que encapsula la lógica para determinar 
+el producto financiero recomendado. Es por ello por lo que generaremos test para comprobar que el método se comporta como esperamos.
+También comprobaremos el caso en el que no existe ninguna recomendación posible para una instancia Cliente.
+
+```java
+	public static String determinarProducto(Cliente cliente) {
+        int edad = cliente.getEdad();
+        boolean estudiando = cliente.getEstudiando();
+        boolean viveConPadres = cliente.getVive_con_padres();
+        boolean trabaja = cliente.getTrabaja();
+
+        if (edad < 18 && estudiando && viveConPadres) { // Primera decisión
+            return "Cuenta Confort";
+        } else if (edad < 25 && estudiando && !viveConPadres) { // Segunda decisión
+            return "Cuenta Vamos que tú puedes";
+        } else if (edad >= 18 && edad <= 25 && trabaja && viveConPadres) { // Tercera decisión
+            return "Cuenta Ahorra ahora que puedes";
+        } else if (edad >= 18 && edad <= 25 && trabaja && !viveConPadres) { // Cuarta decisión
+            return "Cuenta Saltando del Nido";
+        } else if (edad > 25 && trabaja && viveConPadres) { // Quinta decisión 
+            return "Cuenta Independízate que va siendo hora";
+        } else if (edad > 25 && trabaja && !viveConPadres) { // Sexta decisión 
+            return "Cuenta Bienvenido a la Vida Adulta";
+        } else { // Caso en el cuál no existe un producto recomendado
+            return "No se encontró un producto adecuado";
+        }
+```
 # 2. Definición de los valores de prueba
 
 # 3. Estrategia seguida
